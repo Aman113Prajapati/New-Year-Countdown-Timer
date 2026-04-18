@@ -11,3 +11,5 @@ HTML5 CSS3 JavaScript (Vanilla JS)
 
 Author 
 Aman Prajapati
+
+![image alt](![Project Preview](project proof.png))
