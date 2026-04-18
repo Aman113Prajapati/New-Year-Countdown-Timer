@@ -11,5 +11,5 @@ HTML5 CSS3 JavaScript (Vanilla JS)
 
 Author 
 Aman Prajapati
+![Project Preview](https://raw.githubusercontent.com/Aman113Prajapati/New-Year-Countdown-Timer/main/project%20proof.png)
 
-![image alt](![Project Preview](project proof.png))
