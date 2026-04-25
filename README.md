@@ -8,7 +8,7 @@ Built with pure HTML, CSS, and JavaScript
 
 Technologies Used 
 HTML5 CSS3 JavaScript (Vanilla JS)
-
+ 
 Author 
 Aman Prajapati
 ![Project Preview](https://raw.githubusercontent.com/Aman113Prajapati/New-Year-Countdown-Timer/main/project%20proof.png)
